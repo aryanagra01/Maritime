@@ -1,0 +1,12 @@
+Header Name,Data Type,Units,Submission
+team_name,String,-,YOUR_TEAM_NAME
+category,String,-,A
+report_file_name,String,-,MaritimeHackathon2026_CasePaper_YOUR_TEAM_NAME.pdf
+sum_of_fleet_deadweight,Float,tonnes,4587278
+total_cost_of_fleet,Float,dollars,20495383.32
+average_fleet_safety_score,Float,-,3.27
+no_of_unique_main_engine_fuel_types_in_fleet,Integer,-,8
+sensitivity_analysis_performance,String,Yes/No,Yes
+size_of_fleet_count,Integer,-,22
+total_emission_CO2_eq,Float,tonnes,20447.26
+total_fuel_consumption,Float,tonnes,7255.59
